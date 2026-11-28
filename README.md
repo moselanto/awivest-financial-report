@@ -1,30 +1,41 @@
 # AWIVEST Financial Report 2026
 
-Private working repository for the **AWIVEST 2026 Financial (Annual) Report** and the **Welfare Report 2026**.
+Private working repository for the **AWIVEST 2026 Annual (Financial) Report**, the **Welfare Report 2026** and the **member contributions and earnings workbook**, kept up to date until the audited 31 December 2026 position.
 
-**Confidential:** this repo holds member-level financial data. Keep it private. Do not copy data from here into `awiportal/membersportal`, which must never hold real member data.
+**Confidential:** member-level financial data. Keep this repo private.
+
+**AI agents and new contributors: start with [AGENTS.md](AGENTS.md), then [HANDOVER.md](HANDOVER.md).**
 
 ## Status (28 Nov 2026)
 
 | Item | Status |
 |---|---|
-| Base position | AWI Final Compiled Statement 2018 to Jul 2026 (latest audited), loaded in `data/compiled_2026-07-30.csv` |
-| Reconciliation | `python tools/check_report.py` PASS: members 117,289,397.17 + fees 1,614,427.56 + welfare 1,035,489.57 = 119,939,314.29 |
-| Annual Report draft | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v2).docx` |
-| Welfare Report draft | Town document (July 2026 position); to be added here once figures to 31 Dec 2026 are in |
-| Year-end data | Requested from the Treasurer (see HANDOVER.md, section 4) |
+| Base position | AWI Final Compiled Statement 2018 to Jul 2026 (latest audited) |
+| Fund value 30 Jul 2026 | KES 119,939,314.29 (members 117,289,397.17 + fees 1,614,427.56 + welfare 1,035,489.57) |
+| Checks | `tools/check_report.py` PASS, `tools/check_workbook.py` PASS |
+| Annual Report | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v2).docx` |
+| Workbook | `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` (v5) |
+| Welfare Report | Drafted (Town document, 30 Jul position) |
+| Year-end data | Requested from the Treasurer (HANDOVER section 4) |
 
 ## Layout
 
 ```
-data/compiled_2026-07-30.csv   per member + ACC-FEES + ACC-WELFARE, from the compiled statement
-tools/check_report.py          ties every total to the compiled statement (exit 1 on error)
-reports/                       dated report drafts (.docx / .pdf)
-HANDOVER.md                    where things stand and how to update
-CHANGELOG.md                   every change, newest first
+AGENTS.md        rules and how everything fits together (read first)
+HANDOVER.md      where things stand, open items
+CHANGELOG.md     every change, newest first
+source/          original documents as received (never edit)
+data/            reconciled CSV extracts
+workbook/        live contributions and earnings workbook
+reports/         dated report drafts
+tools/           check_report.py, check_workbook.py
+assets/          AWIVEST logos
 ```
 
-## Related repos
+## Quick start
 
-- `awiportal/membersportal`: members portal (system of record for live data; schema only in git)
-- `moselanto/awivest2026expenses`: AWIVEST Enterprises Limited operating expense register (separate ledger)
+```bash
+pip install openpyxl
+python tools/check_report.py
+python tools/check_workbook.py
+```

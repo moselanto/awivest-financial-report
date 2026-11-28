@@ -1,6 +1,6 @@
 # Handover: AWIVEST Financial Report 2026
 
-Last updated: **28 November 2026** (update 1: repo set up, Annual Report draft v2).
+Last updated: **28 November 2026** (update 2: sources, workbook v5, AGENTS.md, logos). Read AGENTS.md first.
 
 Read this first. Update it every time data or reports change.
 
@@ -40,6 +40,14 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
    - Figure 4 donut: contributions net of withdrawals 81.75 / income 37.16 / welfare 1.04, giving 68.2% / 31.0% / 0.9%, consistent with table 5.2. Embedded chart data updated too.
    - Figures 5 and 7 and the section 6 concentration paragraph marked "provider labels to confirm".
 5. Welfare Report 2026 drafted as a Town document on the 30 July position.
+6. **Update 2 (28 Nov 2026):**
+   - `source/` holds the originals as received: compiled statement PDF, Annual Report draft v1 (.docx), workbook v4 (.xlsx). Never edit these.
+   - `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` is now **v5**. Errors fixed:
+     - Earnings & Balances showed 2026 interest as 0 and did not deduct Lydia Kasera's KES 1,455,000 withdrawal, so balances were understated by 5,321,134.17 and AWI-007 overstated by 1,455,000. Added column N (unallocated 2026 growth, from the compiled statement) and O (withdrawals paid); I = G + H + N, J = E + F + I - O. All 48 balances now tie to the compiled statement to the cent.
+     - Summary showed total fund 114,997,403 (old fees figure, no welfare, no 2026 growth). Now members + fees (1,614,427.56) + welfare (1,035,489.57) = 119,939,314.30, with an "Agrees" check in B42.
+     - Member Statement "As at" corrected from 4 August to 30 July 2026; Cover version v5; Reconciliation & Queries section 7 records the changes.
+   - Annual Report draft v2 re-audited: the 48-row member appendix ties row by row and in total to the compiled statement; Figure 6 balance bands (10/5/13/14/2/4) confirmed; growth +11.1% and +10.2% confirmed; 1.44x and 44.7% confirmed.
+   - `tools/check_workbook.py` added (PASS); `AGENTS.md` added with full rules for any agent; logos added to `assets/`.
 
 ## 4. Open items
 
@@ -53,6 +61,12 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
 | 6 | Treatment of 2026 operating expenses (expense register v1.9, KES 395,124.45; 119,191.80 paid personally by Dr. Agnes) | Board |
 | 7 | Board/committee meetings and attendance; office bearers; previous AGM minutes | Secretary |
 | 8 | Audited financial statements 2026 | Auditor (Feb 2027) |
+| 9 | Lydia Kasera status: Annual Report says "Exited / Withdrew 31 Jul 2026, settled per the deed"; workbook and portal still "Exiting" with 6,208,245.71 in the fund. Confirm and align | Chairlady |
+| 10 | Director name spelling: Governance table "Everlyn Akelo Okech" vs statement "Everlyn Akelo Oketch" | Secretary |
+| 11 | Member list: "Agnes' " (AWI-039) needs a full name; Jennifer Barassa and Silper Pesa on the 2026 schedule have no balances | Treasurer |
+| 12 | Entity name: workbook says "AWIVEST LTD"; expense register uses "AWIVEST Enterprises Limited". Confirm the legal name for the report | Chairlady |
+| 13 | Provider split of 2026 growth (workbook column N) once provider statements arrive | Treasurer |
+| 14 | Treasurer name and email (to record in AGENTS.md section 7) | Wigsby |
 
 ## 5. Rules
 
