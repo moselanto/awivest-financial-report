@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-28, update 8: minutes simplified
+- Minutes of the 27 Nov 2026 Chairlady call rewritten short and simple (v2): four sections, one options table, seven actions; appendix removed (screenshots kept in `minutes/src/`).
+
 ## 2026-11-28, update 7: minutes of the Chairlady call, 27 Nov 2026
 - Added `minutes/2026-11-27 AWIVEST Minutes, Chairlady call (draft v1).docx` (built by `tools/build_minutes_2026_11_27.py`): agenda, reports, work report request, Chairlady's return by Sat 5 Dec, social media with Mercy's team, KOFISI party Fri 11 Dec, four investment scenarios, reference material (Appendix A), action items A1 to A10.
 
