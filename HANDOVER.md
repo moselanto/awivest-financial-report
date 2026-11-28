@@ -69,6 +69,10 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
    - Minutes of the Chairlady call on Fri 27 Nov 2026: `minutes/2026-11-27 AWIVEST Minutes, Chairlady call (v2).docx` (short version; builder `tools/build_minutes_2026_11_27.py`). Actions: reports and work report by Fri 4 Dec (Moses); exit payments and Treasurer contact (Dr. Agnes); KOFISI party Fri 11 Dec; Mercy's team on social media week of 7 Dec; investment options paper on four scenarios.
    - Two emails to Dr. Agnes saved in `correspondence/` (minutes cover email; four draft documents with the exit question). Next: when she answers, rebuild the reports with `tools/build_reports.py`; any payment after 30 Jul 2026 goes in as a 2026 withdrawal in the 31 Dec figures.
 
+## 3a. Investment strategy (minutes action 7)
+
+Draft paper: `reports/2026-11-28 AWIVEST Investment Strategy Options (draft v1).docx`. Net return on KES 100M at current rates: S1 managers 8.57%; S2 direct government 11.53%; S3 half and half 10.38%; S4 fully self-managed 8.64% after about KES 3.18M staff and dealing costs. Recommendation: phase in S3, then S2/S4. Open: legal opinion (CIS rules, 50-member cap), tax opinion (corporation tax on company income), actual provider fees, manager and bank quotes. Refresh rates before the Board meeting.
+
 ## 4. Open items
 
 | # | Item | Owner |

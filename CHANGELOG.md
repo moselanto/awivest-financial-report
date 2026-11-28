@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-28, update 11: investment strategy options paper
+- Added `reports/2026-11-28 AWIVEST Investment Strategy Options (draft v1).docx` (builder `tools/build_investment_options.py`): Scenario 1 KES 1M in 13 options (current Jubilee/Britam funds, top MMFs/FIFs, IFB, T-bonds, T-bill, bank FD); Scenario 2 KES 100M direct (government, banks, SACCOs, NSE) vs the 15% target; Scenario 3 50/50 with manager shortlist and process; Scenario 4 fully self-managed with staffing and controls; side-by-side, pre-conditions, sources. Market data to 26 Nov 2026.
+
 ## 2026-11-28, update 10: expense register email
 - Added `correspondence/2026-11-28 Email to Agnes, expense register 2026.md`. Flag: personally paid amount is KES 109,741.80 in this email vs 119,191.80 in AGENTS.md and the Financial Report (to reconcile against the expense register).
 
