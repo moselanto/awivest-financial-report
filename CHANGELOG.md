@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-28, update 10: expense register email
+- Added `correspondence/2026-11-28 Email to Agnes, expense register 2026.md`. Flag: personally paid amount is KES 109,741.80 in this email vs 119,191.80 in AGENTS.md and the Financial Report (to reconcile against the expense register).
+
 ## 2026-11-28, update 9: emails to Dr. Agnes
 - Added `correspondence/` with the two copy-paste emails to Dr. Agnes: minutes cover email, and the four draft documents with the exit-payment question.
 - HANDOVER and README updated (minutes, correspondence, next steps).
