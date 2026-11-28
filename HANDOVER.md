@@ -1,6 +1,6 @@
 # Handover: AWIVEST Financial Report 2026
 
-Last updated: **28 November 2026** (update 3: interest headings confirmed, legal name, exits unpaid; workbook v6, report draft v3). Read AGENTS.md first.
+Last updated: **28 November 2026** (update 4: document standard, director name, Treasurer data request; report draft v4). Read AGENTS.md first.
 
 Read this first. Update it every time data or reports change.
 
@@ -53,6 +53,10 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
    - Legal name AWIVEST Enterprises Limited: workbook titles changed from "AWIVEST LTD"; report section 1 (AGM notice) and section 2 now name it.
    - Exits: Wigsby is not sure whether Lydia Kasera's remaining balance or Nelly Opiyo's balance has been paid. Report 5.5 now reads "Exiting ... payment of the remaining balance not yet confirmed" (was "Exited ... settled per the deed"). Both stay "Exiting" in the workbook.
    - Report: `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v3).docx`.
+8. **Update 4 (28 Nov 2026):**
+   - Document standard added: `docs/DOCUMENT-STANDARD.md` (AWI palette, type, header/footer, tables, writing rules) and `tools/awi_docx.py` (python-docx helpers). All future documents follow it.
+   - Director name confirmed as Everlyn Akelo Oketch; governance table corrected in report draft v4 (no other changes).
+   - Treasurer data request drafted in the house style (`tools/build_data_request.py`).
 
 ## 4. Open items
 
@@ -67,11 +71,11 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
 | 7 | Board/committee meetings and attendance; office bearers; previous AGM minutes | Secretary |
 | 8 | Audited financial statements 2026 | Auditor (Feb 2027) |
 | 9 | Exit payments NOT confirmed: Lydia Kasera (AWI-007) remaining 6,208,245.71 and Nelly Opiyo (AWI-022) 7,865,698.84. Get bank evidence (date, amount, reference) before marking either "Exited" | Treasurer / Chairlady |
-| 10 | Director name spelling: Governance table "Everlyn Akelo Okech" vs statement "Everlyn Akelo Oketch" | Secretary |
-| 11 | Member list: "Agnes' " (AWI-039) needs a full name; Jennifer Barassa and Silper Pesa on the 2026 schedule have no balances | Treasurer |
+| 10 | RESOLVED 28 Nov 2026: director is Everlyn Akelo Oketch (report draft v4 governance table corrected) | - |
+| 11 | Member list: "Agnes' " (AWI-039) needs a full name (pending; asked in data request A5); Jennifer Barassa and Silper Pesa on the 2026 schedule have no balances | Treasurer |
 | 12 | RESOLVED 28 Nov 2026: legal name is AWIVEST Enterprises Limited | - |
 | 13 | Provider split of 2026 growth (workbook column N) once provider statements arrive | Treasurer |
-| 14 | Treasurer name and email (to record in AGENTS.md section 7) | Wigsby |
+| 14 | Treasurer name and email still unknown. Data request drafted (`reports/2026-11-28 AWIVEST Treasurer Data Request 2026.docx`: Part A by Fri 11 Dec 2026, Part B by Fri 15 Jan 2027); to be shared with Dr. Agnes for forwarding | Wigsby / Chairlady |
 
 ## 5. Rules
 

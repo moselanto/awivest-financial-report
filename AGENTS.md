@@ -8,7 +8,7 @@ Private working repo for African Women Investors (AWIVEST). Legal registered nam
 
 | Deliverable | Live file |
 |---|---|
-| Annual (Financial) Report 2026 | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v3).docx` (newest dated file in `reports/` is current) |
+| Annual (Financial) Report 2026 | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v4).docx` (newest dated file in `reports/` is current) |
 | Welfare Report 2026 | Town document (July position); add a `.docx`/`.pdf` here when finalised |
 | Member contributions and earnings workbook | `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` (v6) |
 | Reconciled data | `data/compiled_2026-07-30.csv` |
@@ -102,18 +102,18 @@ Sections marked "AWAITING DATA" are filled when the data in HANDOVER section 4 a
 
 ## 7. People
 
-Dr. Agnes A. Odinga, Founder and Chairlady (reviewer). Moses Munyi, Digital and Systems Support (prepares the files). Treasurer: name and email to be recorded here when known.
+Dr. Agnes A. Odinga, Founder and Chairlady (reviewer). Moses Munyi, Digital and Systems Support (prepares the files). Directors include Rachel Anyango Mirindo and **Everlyn Akelo Oketch** (spelling confirmed 28 Nov 2026; not "Okech"). Treasurer: name and email not yet known; requests to the Treasurer go through Dr. Agnes.
 
-## 8. Brand
+## 8. Brand and document standard
 
-Logos in `assets/` (`logo-black.png` for light backgrounds, `logo-white.png` for dark). Brand colours used in the report: purple `#702070`, lime `#8DB828`, teal `#1F6F8B`.
+All documents follow [`docs/DOCUMENT-STANDARD.md`](docs/DOCUMENT-STANDARD.md): AWI palette (purple `#702070`, magenta `#E00080`, gold `#B7791F` for status, lilac `#E3D6E5`, tint `#F8F4F9`, text `#2B2B2B`, grey `#6B6B6B`), Calibri, A4, logo top left, branded header and footer, purple-header tables whose rows never split across pages. Build Word files with `tools/awi_docx.py`. Logos in `assets/` (`logo-black.png` for light backgrounds, `logo-white.png` for dark).
 
 ## 9. Update checklist (every time)
 
 1. Save the new source document in `source/` as `YYYY-MM-DD <description>.<ext>`.
 2. Add or refresh `data/` (new dated CSV if the reporting date changes; update control totals in both tools).
 3. Update the workbook (section 4) and bump the Cover version.
-4. Update the report as a new dated file in `reports/`.
+4. Update the report as a new dated file in `reports/`, formatted per `docs/DOCUMENT-STANDARD.md`.
 5. Run both checks until PASS.
 6. Update HANDOVER.md (status, figures, open items) and add a CHANGELOG entry at the top.
 7. One commit to `main` naming what changed.

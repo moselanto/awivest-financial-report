@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-28, update 4: document standard, director name, Treasurer data request
+- Added `docs/DOCUMENT-STANDARD.md`: how every AWIVEST document must look (palette, logo, A4 layout, Calibri type scale, header/footer, tables that never split rows, callouts, writing rules, file naming, pre-share checklist).
+- Added `tools/awi_docx.py` (house-style helpers for python-docx) and `tools/build_data_request.py`.
+- Added `reports/2026-11-28 AWIVEST Treasurer Data Request 2026.docx` (Part A by Fri 11 Dec 2026, Part B by Fri 15 Jan 2027).
+- Annual Report draft v4: governance table now reads Everlyn Akelo Oketch (was Okech). No figures changed.
+- AGENTS.md sections 7 and 8 updated; HANDOVER items 10 resolved, 11 and 14 updated.
+
 ## 2026-11-28, update 3: interest headings confirmed, legal name, exits
 - Confirmed from the compiled statement header (column positions): Britam 2024-30 Jul 2026 = 17,883,723.44; Jubilee MMF = 5,013,993.43; Jubilee FIF Apr-Jul 2026 = 281,504.63; 2018-2023 has two columns (3,027,291.99 and 10,950,882.85). Workbook v4 and the members portal had these one column off.
 - Workbook v6: Compiled tab headings corrected; "AWIVEST LTD" replaced by "AWIVEST Enterprises Limited"; reconciliation section 8.
