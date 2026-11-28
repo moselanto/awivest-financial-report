@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28, update 12: investment pack
+- Added Board summary of the investment options paper (draft v1), Investment Policy Statement (draft v1, for Board approval), builder `tools/build_investment_pack.py`.
+- Added `correspondence/`: RFP emails to five fund managers (proposals due Fri 18 Dec 2026); letters requesting a legal opinion (capital markets advocate) and a tax opinion.
+
 ## 2026-11-28, update 11: investment strategy options paper
 - Added `reports/2026-11-28 AWIVEST Investment Strategy Options (draft v1).docx` (builder `tools/build_investment_options.py`): Scenario 1 KES 1M in 13 options (current Jubilee/Britam funds, top MMFs/FIFs, IFB, T-bonds, T-bill, bank FD); Scenario 2 KES 100M direct (government, banks, SACCOs, NSE) vs the 15% target; Scenario 3 50/50 with manager shortlist and process; Scenario 4 fully self-managed with staffing and controls; side-by-side, pre-conditions, sources. Market data to 26 Nov 2026.
 
