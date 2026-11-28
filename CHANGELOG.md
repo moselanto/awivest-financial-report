@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28, update 9: emails to Dr. Agnes
+- Added `correspondence/` with the two copy-paste emails to Dr. Agnes: minutes cover email, and the four draft documents with the exit-payment question.
+- HANDOVER and README updated (minutes, correspondence, next steps).
+
 ## 2026-11-28, update 8: minutes simplified
 - Minutes of the 27 Nov 2026 Chairlady call rewritten short and simple (v2): four sections, one options table, seven actions; appendix removed (screenshots kept in `minutes/src/`).
 

@@ -18,6 +18,8 @@ Private working repository for the **AWIVEST 2026 Annual (Financial) Report**, t
 | Workbook | `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` (v6) |
 | Welfare Report | `reports/2026-11-28 AWIVEST Welfare Report 2026 (draft v3).docx` |
 | Year-end data | Treasurer data request drafted (`reports/2026-11-28 AWIVEST Treasurer Data Request 2026 (v2).docx`) |
+| Minutes | `minutes/` (latest: 27 Nov 2026 Chairlady call, v2) |
+| Correspondence | `correspondence/` (emails drafted for sending) |
 | Document standard | `docs/DOCUMENT-STANDARD.md` (all documents follow it) |
 
 ## Layout

@@ -1,6 +1,6 @@
 # Handover: AWIVEST Financial Report 2026
 
-Last updated: **28 November 2026** (update 6: exits framed as a question to Dr. Agnes; data request v2; Annual v6, Financial v2, Welfare v3). Read AGENTS.md first.
+Last updated: **28 November 2026** (update 9: minutes of 27 Nov call; emails to Dr. Agnes drafted in `correspondence/`; reports Annual v6, Financial v2, Welfare v3, data request v2). Read AGENTS.md first.
 
 Read this first. Update it every time data or reports change.
 
@@ -65,6 +65,9 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
    - Exit payments are a question to Dr. Agnes, not the Treasurer: data request v2 adds section 2 (Q1 Lydia Kasera remaining 6,208,245.71; Q2 Nelly Opiyo 7,865,698.84; Q3 expected date if unpaid; Q4 Treasurer name and email). Treasurer Part A renumbered (old A2 removed); Received column added; reference AWI/FIN/2026/DR-01.
    - All reports show the two exits the same way (`exit_block` in `build_reports.py`): balances still in the fund, "Question for Dr. Agnes" callout, and a side-by-side of not paid (48 accounts, fund 119,939,314.29) vs both paid (46 accounts, fund 105,865,369.74).
    - Document control table added to each report.
+11. **Update 7 to 9 (28 Nov 2026):**
+   - Minutes of the Chairlady call on Fri 27 Nov 2026: `minutes/2026-11-27 AWIVEST Minutes, Chairlady call (v2).docx` (short version; builder `tools/build_minutes_2026_11_27.py`). Actions: reports and work report by Fri 4 Dec (Moses); exit payments and Treasurer contact (Dr. Agnes); KOFISI party Fri 11 Dec; Mercy's team on social media week of 7 Dec; investment options paper on four scenarios.
+   - Two emails to Dr. Agnes saved in `correspondence/` (minutes cover email; four draft documents with the exit question). Next: when she answers, rebuild the reports with `tools/build_reports.py`; any payment after 30 Jul 2026 goes in as a 2026 withdrawal in the 31 Dec figures.
 
 ## 4. Open items
 
