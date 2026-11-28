@@ -8,10 +8,10 @@ Private working repo for African Women Investors (AWIVEST). Legal registered nam
 
 | Deliverable | Live file |
 |---|---|
-| Annual Report 2026 | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v5).docx` (house style, built by `tools/build_reports.py`; newest dated file in `reports/` is current) |
-| Financial Report 2026 | `reports/2026-11-28 AWIVEST Financial Report 2026 (draft v1).docx` (statements of members' funds and changes, notes) |
-| Welfare Report 2026 | `reports/2026-11-28 AWIVEST Welfare Report 2026 (draft v2).docx` |
-| Treasurer data request | `reports/2026-11-28 AWIVEST Treasurer Data Request 2026.docx` |
+| Annual Report 2026 | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v6).docx` (house style, built by `tools/build_reports.py`; newest dated file in `reports/` is current) |
+| Financial Report 2026 | `reports/2026-11-28 AWIVEST Financial Report 2026 (draft v2).docx` (statements of members' funds and changes, notes) |
+| Welfare Report 2026 | `reports/2026-11-28 AWIVEST Welfare Report 2026 (draft v3).docx` |
+| Treasurer data request | `reports/2026-11-28 AWIVEST Treasurer Data Request 2026 (v2).docx` |
 | Member contributions and earnings workbook | `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` (v6) |
 | Reconciled data | `data/compiled_2026-07-30.csv` |
 

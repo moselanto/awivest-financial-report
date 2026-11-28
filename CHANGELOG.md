@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28, update 6: exits as a question to Dr. Agnes; four documents refreshed
+- Treasurer Data Request v2: new section 2, Questions for Dr. Agnes (exit payments, Treasurer contact); Part A renumbered; Received column; reference number.
+- Annual Report draft v6, Financial Report draft v2, Welfare Report draft v3: document control table; consistent exit section with not-paid vs paid comparison; information-awaited tables point exit questions to the Chairlady. No figures changed; both checks PASS.
+
 ## 2026-11-28, update 5: reports generated in the house style
 - Added `tools/build_reports.py` and `tools/awi_charts.py`; extended `tools/awi_docx.py` (KPI tiles, pictures, page breaks, totals rows).
 - Added Annual Report draft v5, Financial Report draft v1 and Welfare Report draft v2 in `reports/`, all built from `data/compiled_2026-07-30.csv` and the reconciled appendix. No figures changed; both checks PASS.

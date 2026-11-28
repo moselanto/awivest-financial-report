@@ -1,6 +1,6 @@
 # Handover: AWIVEST Financial Report 2026
 
-Last updated: **28 November 2026** (update 5: Annual Report v5, Financial Report v1 and Welfare Report v2 generated in the house style). Read AGENTS.md first.
+Last updated: **28 November 2026** (update 6: exits framed as a question to Dr. Agnes; data request v2; Annual v6, Financial v2, Welfare v3). Read AGENTS.md first.
 
 Read this first. Update it every time data or reports change.
 
@@ -61,6 +61,10 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
    - `tools/build_reports.py` generates three reports from `data/` with assertions on every control total: Annual Report draft v5 (full rebuild in the house style, charts in AWI palette), Financial Report draft v1 (new: highlights, statement of members' funds with 31 Dec 2025 comparatives, statement of changes by pool, sources of value, income by provider, notes 6.1 to 6.11 presented with reference to IFRS principles, member appendix) and Welfare Report draft v2 (docx in house style).
    - Welfare pool shown without a 31 Dec 2025 comparative until the Treasurer confirms when the KES 1,000,000 was received (request A3).
    - No figures changed; both checks PASS.
+10. **Update 6 (28 Nov 2026):**
+   - Exit payments are a question to Dr. Agnes, not the Treasurer: data request v2 adds section 2 (Q1 Lydia Kasera remaining 6,208,245.71; Q2 Nelly Opiyo 7,865,698.84; Q3 expected date if unpaid; Q4 Treasurer name and email). Treasurer Part A renumbered (old A2 removed); Received column added; reference AWI/FIN/2026/DR-01.
+   - All reports show the two exits the same way (`exit_block` in `build_reports.py`): balances still in the fund, "Question for Dr. Agnes" callout, and a side-by-side of not paid (48 accounts, fund 119,939,314.29) vs both paid (46 accounts, fund 105,865,369.74).
+   - Document control table added to each report.
 
 ## 4. Open items
 
@@ -74,12 +78,12 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
 | 6 | Treatment of 2026 operating expenses (expense register v1.9, KES 395,124.45; 119,191.80 paid personally by Dr. Agnes) | Board |
 | 7 | Board/committee meetings and attendance; office bearers; previous AGM minutes | Secretary |
 | 8 | Audited financial statements 2026 | Auditor (Feb 2027) |
-| 9 | Exit payments NOT confirmed: Lydia Kasera (AWI-007) remaining 6,208,245.71 and Nelly Opiyo (AWI-022) 7,865,698.84. Get bank evidence (date, amount, reference) before marking either "Exited" | Treasurer / Chairlady |
+| 9 | Exit payments NOT confirmed (question with Dr. Agnes, data request section 2): Lydia Kasera (AWI-007) remaining 6,208,245.71 and Nelly Opiyo (AWI-022) 7,865,698.84. Get bank evidence (date, amount, reference) before marking either "Exited" | Treasurer / Chairlady |
 | 10 | RESOLVED 28 Nov 2026: director is Everlyn Akelo Oketch (report draft v4 governance table corrected) | - |
 | 11 | Member list: "Agnes' " (AWI-039) needs a full name (pending; asked in data request A5); Jennifer Barassa and Silper Pesa on the 2026 schedule have no balances | Treasurer |
 | 12 | RESOLVED 28 Nov 2026: legal name is AWIVEST Enterprises Limited | - |
 | 13 | Provider split of 2026 growth (workbook column N) once provider statements arrive | Treasurer |
-| 14 | Treasurer name and email still unknown. Data request drafted (`reports/2026-11-28 AWIVEST Treasurer Data Request 2026.docx`: Part A by Fri 11 Dec 2026, Part B by Fri 15 Jan 2027); to be shared with Dr. Agnes for forwarding | Wigsby / Chairlady |
+| 14 | Treasurer name and email still unknown. Data request drafted (`reports/2026-11-28 AWIVEST Treasurer Data Request 2026 (v2).docx`: Part A by Fri 11 Dec 2026, Part B by Fri 15 Jan 2027); to be shared with Dr. Agnes for forwarding | Wigsby / Chairlady |
 
 ## 5. Rules
 

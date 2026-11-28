@@ -56,6 +56,34 @@ assert sum(num(a[6]) for a in APPX) == MEM_TOTAL
 OPEN, C26, G26, W26 = (sum(num(a[i]) for a in APPX) for i in (2, 3, 4, 5))
 assert (OPEN, C26, G26, W26) == (D("106396145.00"), D("7027118.00"), D("5321134.17"), D("1455000.00"))
 
+
+CONTINUING = len(members) - len(EXITS)
+
+def doc_control(d, title, version):
+    d.h2("Document control")
+    d.key_value([("Document", title), ("Version", version), ("Date", "Saturday 28 November 2026"),
+                 ("Status", "Draft for Board review. Not audited"),
+                 ("Prepared by", "Moses Munyi, Digital and Systems Support"),
+                 ("Reviewer", "Dr. Agnes A. Odinga, Founder and Chairlady"),
+                 ("Open questions", "Exit payments (Lydia Kasera, Nelly Opiyo): with the Chairlady. Year-end data: with the Treasurer")])
+
+def exit_block(d):
+    """The two exiting members: payment status is a question to the Chairlady. Show both positions."""
+    t = d.data_table(["Member", "Position in the compiled statement", "Balance (KES)", "Paid out?"], [
+        ["Lydia Kasera (AWI-007)", "Exiting. Deed of Withdrawal 31 Jul 2026. KES 1,455,000.00 already refunded in 2026 and deducted", k(EXITS["AWI-007"]), "To confirm"],
+        ["Nelly Opiyo (AWI-022)", "Exiting. Full balance still held in the fund", k(EXITS["AWI-022"]), "To confirm"],
+        ["Total still held for exiting members", "", k(EXIT_TOTAL), ""]], [4.0, 7.6, 3.2, 2.2], number_cols=(2,))
+    d.bold_last_row(t)
+    d.status_callout("Question for Dr. Agnes", "Have the remaining balances of Lydia Kasera and Nelly Opiyo been paid "
+                     "out? For each payment we need the date, amount and bank reference. Until this is confirmed, both "
+                     "balances stay in the fund and both members are shown as exiting, not exited.")
+    t = d.data_table(["Effect on the fund at 30 July 2026", "Not yet paid (as reported)", "If both paid in full"], [
+        ["Member accounts in the fund", str(len(members)), str(CONTINUING)],
+        ["Member balances (KES)", k(MEM_TOTAL), k(MEM_TOTAL - EXIT_TOTAL)],
+        ["Fund value (KES)", k(FUND), k(FUND - EXIT_TOTAL)]], [7.0, 5.0, 5.0], number_cols=(1, 2))
+    d.caption("Paying out the exits does not change any continuing member's balance; it only reduces the size of the fund. "
+              "A payment made after 30 July 2026 will appear as a withdrawal in the 31 December 2026 figures.")
+
 # ---------- charts ----------
 CH = {}
 CH["contrib"] = ch.bars(TMP / "c1.png", ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026*"],
@@ -96,6 +124,7 @@ def financial():
                  ("Prepared for", "The Board of Directors and members")])
     d.status_callout("Draft", "Figures are at 30 July 2026, the latest audited position. The full-year statements to "
                      "31 December 2026 will follow when the data listed in Note 11 is received.")
+    doc_control(d, "AWIVEST Financial Report 2026", "Draft v2")
     contents(d, [("1", "Financial highlights"), ("2", "Statement of members' funds"), ("3", "Statement of changes in members' funds"),
                  ("4", "Sources of fund value since 2018"), ("5", "Investment income"), ("6", "Notes to the financial information"),
                  ("A", "Appendix: member balances")])
@@ -110,7 +139,8 @@ def financial():
                  ("1.44x", "Fund value for every shilling contributed since 2018")])
     d.para("In plain terms: members' money grew from KES 107.97 million to KES 119.94 million in the first seven months of "
            "2026. About KES 7.03 million came from new contributions and KES 5.36 million from investment income; one "
-           "partial exit refund of KES 1.455 million was paid out.")
+           "partial exit refund of KES 1.455 million was paid out. Two members are exiting; whether their remaining balances "
+           "(KES 14.07 million in total) have been paid out is being confirmed with the Chairlady (Note 6.6).")
 
     d.h1("2  Statement of members' funds")
     d.para("What the fund holds on behalf of members, by pool.", 9.5, color=GREY)
@@ -124,7 +154,7 @@ def financial():
     d.caption("The components add to KES 119,939,314.30; the compiled statement shows 119,939,314.29. The KES 0.01 "
               "difference is rounding in the source. " + SRC_NOTE)
     t = d.data_table(["Of which", "30 Jul 2026 (KES)"], [
-        ["Balances of members who are exiting (Note 6.6)", k(EXIT_TOTAL)],
+        ["Balances of the two exiting members, payment status to be confirmed (Note 6.6)", k(EXIT_TOTAL)],
         ["Fund value attributable to continuing members and pools", k(FUND - EXIT_TOTAL)]], [13.0, 4.0], number_cols=(1,))
     d.bold_last_row(t)
 
@@ -206,13 +236,7 @@ def financial():
            "awaiting confirmation from the Treasurer, so the pool is shown as recognised in 2026 without a 31 December "
            "2025 comparative. Full detail is in the Welfare Report 2026.")
     d.h2("6.6  Members exiting the fund")
-    t = d.data_table(["Member", "Status", "Balance (KES)"], [
-        ["Lydia Kasera (AWI-007)", "Exiting. Deed of Withdrawal 31 Jul 2026; KES 1,455,000.00 refunded in 2026", k(EXITS["AWI-007"])],
-        ["Nelly Opiyo (AWI-022)", "Exiting. Full balance held pending pay-out", k(EXITS["AWI-022"])],
-        ["Total payable on settlement", "", k(EXIT_TOTAL)]], [4.6, 8.4, 4.0], number_cols=(2,))
-    d.bold_last_row(t)
-    d.para("These balances are payable to the members when their exits are settled. Payment of either balance has not "
-           "yet been confirmed; each will be recorded only on bank evidence of date, amount and reference.")
+    exit_block(d)
     d.h2("6.7  Operating expenses")
     d.para("Operating expenses are recorded in a separate company expense register (version 1.9: KES 395,124.45 for 2026 "
            "to date) and have not been charged to members' funds. Whether they are borne by the company, charged to the "
@@ -230,14 +254,14 @@ def financial():
     d.data_table(["#", "Information", "Owner", "Due"], [
         ["1", "Contributions August to December 2026, with bank and M-PESA statements", "Treasurer", "11 Dec 2026 / 15 Jan 2027"],
         ["2", "Provider statements to 31 December 2026 (Britam, Jubilee MMF, Jubilee FIF)", "Treasurer", "15 Jan 2027"],
-        ["3", "Exit payment evidence: Lydia Kasera and Nelly Opiyo", "Treasurer / Chairlady", "11 Dec 2026"],
+        ["3", "Whether the exit balances of Lydia Kasera and Nelly Opiyo have been paid, with date, amount and reference", "Dr. Agnes (Chairlady)", "11 Dec 2026"],
         ["4", "Operating expenses and receipts to 31 December 2026", "Treasurer", "15 Jan 2027"],
         ["5", "Audited financial statements 2026", "Auditor", "February 2027"]], [1.0, 9.0, 3.4, 3.6], first_col_accent=True)
 
     d.page_break()
     appendix(d)
     d.caption("Prepared for the Board of AWIVEST Enterprises Limited  |  Draft, 28 November 2026")
-    p = OUT / f"{DATE} AWIVEST Financial Report 2026 (draft v1).docx"; d.save(p); return p
+    p = OUT / f"{DATE} AWIVEST Financial Report 2026 (draft v2).docx"; d.save(p); return p
 
 def appendix(d, letter="A"):
     d.h1(f"{letter}  Appendix: member balances (KES)")
@@ -257,6 +281,7 @@ def welfare():
     d.key_value([("Fund", "AWIVEST Welfare Fund (pooled account)"), ("Reporting date", "30 July 2026"),
                  ("Status", "Draft for Board review; to be updated to 31 December 2026"),
                  ("For decision at", "Annual General Meeting, Saturday 20 March 2027 (proposed)")])
+    doc_control(d, "AWIVEST Welfare Fund Report 2026", "Draft v3")
     d.h1("1  Summary")
     d.kpi_tiles([(f"KES {WELF_TOTAL / 1000000:.2f}M", "Welfare fund balance at 30 July 2026"),
                  (f"KES {k(W_CONTRIB)}", "Contributions received"),
@@ -342,7 +367,7 @@ def welfare():
     d.bullet("The welfare pool is reported separately from member balances and from the membership fees pool.")
     d.bullet("Figures are in Kenya Shillings and are not yet audited for the full year.")
     d.caption("Prepared for the Board of AWIVEST Enterprises Limited  |  Draft, 28 November 2026")
-    p = OUT / f"{DATE} AWIVEST Welfare Report 2026 (draft v2).docx"; d.save(p); return p
+    p = OUT / f"{DATE} AWIVEST Welfare Report 2026 (draft v3).docx"; d.save(p); return p
 
 
 # ======================================================================
@@ -358,6 +383,7 @@ def annual():
     d.kpi_tiles([("KES 119.94M", "Fund value at 30 July 2026"), ("+11.1%", "Growth since 31 December 2025"),
                  ("48", "Member accounts, reconciled to the cent"), ("KES 83.20M", "Lifetime member contributions"),
                  ("KES 37.16M", "Lifetime investment income"), ("KES 1.04M", "Welfare fund")])
+    doc_control(d, "AWIVEST Annual Report 2026", "Draft v6")
     contents(d, [("1", "Notice of Annual General Meeting"), ("2", "AWIVEST at a glance"), ("3", "Chairlady's statement"),
                  ("4", "Performance highlights"), ("5", "Financial review"), ("6", "Investment review"),
                  ("7", "Welfare fund"), ("8", "Governance"), ("9", "Risk management"), ("10", "Operations and progress in 2026"),
@@ -419,7 +445,7 @@ def annual():
               "Our investments continued to work for us. In the first seven months of 2026, members contributed KES 7.03 "
               "million and the fund earned KES 5.32 million on member balances, a money-weighted return of 4.77% for the "
               "seven months. Our welfare fund stands at KES 1.04 million, ready to support members in times of need.",
-              "Two members are leaving the fund this year, and we thank them for the part they played in our journey.",
+              "Two members, Lydia Kasera and Nelly Opiyo, are leaving the fund, and we thank them for the part they played in our journey.",
               "For 2027 our focus is clear: take the members' portal live, put our governance framework into practice, "
               "diversify our investments responsibly and prepare AWIVEST for its next stage of growth.",
               "Thank you for your trust, your commitment and your contributions. Together, we are proving what African women can build."]:
@@ -436,7 +462,7 @@ def annual():
         ["Growth on member balances (KES)", "n/a", "5,321,134", "Awaiting data", "7 months"],
         ["Money-weighted return", "n/a", "4.77%", "Awaiting data", "Jan to Jul"],
         ["Welfare fund (KES)", "n/a", "1,035,490", "Awaiting data", "New"],
-        ["Member accounts", "48", "48", "Awaiting data", "2 exiting"]], [5.2, 2.9, 2.9, 3.0, 3.0], number_cols=(1, 2, 3))
+        ["Member accounts", "48", "48", "Awaiting data", "2 exiting, payment to confirm"]], [5.2, 2.9, 2.9, 3.0, 3.0], number_cols=(1, 2, 3))
     d.caption("Member balances at 30 July 2026 are after the 2026 partial refund to Lydia Kasera. The return is "
               "money-weighted on the 48 member accounts, 1 January to 30 July 2026 (Modified Dietz, cross-checked by XIRR); not annualised.")
     d.figure_title("Figure 1  Member contributions by year (KES millions)")
@@ -480,12 +506,9 @@ def annual():
     d.picture(CH["bands"], 15)
     d.para(f"The median member balance is KES {MEDIAN:,.0f} and the average is KES {AVG:,.0f}. The ten largest accounts "
            f"hold {TOP10:.0%} of member balances, so growing the number of regular contributors is a priority for 2027.")
-    d.h2("5.5  Member exits")
-    t = d.data_table(["Member", "Status", "Balance (KES)"], [
-        ["Lydia Kasera (AWI-007)", "Exiting. Deed of Withdrawal 31 Jul 2026; KES 1,455,000 withdrawn in 2026; payment of the remaining balance not yet confirmed", k(EXITS["AWI-007"])],
-        ["Nelly Opiyo (AWI-022)", "Exiting. Full balance held pending pay-out", k(EXITS["AWI-022"])]],
-        [4.4, 8.6, 4.0], number_cols=(2,))
-    d.para(f"Fund value excluding exiting members is KES {k(FUND - EXIT_TOTAL)}, the capital base for continuing members going into 2027.")
+    d.h2("5.5  Members exiting the fund")
+    d.para("Two members are leaving AWIVEST. Their balances are still included in the fund value above.")
+    exit_block(d)
 
     d.h1("6  Investment review")
     d.para("AWIVEST invests members' funds with regulated collective investment schemes in Kenya. In 2026 funds were "
@@ -589,7 +612,7 @@ def annual():
             "To confirm the minutes of the previous General Meeting.",
             "To receive and adopt the Annual Report and audited financial statements for the year ended 31 December 2026.",
             "To receive the Welfare Fund Report and adopt the welfare policy, including the annual welfare contribution.",
-            "To ratify the exits of Lydia Kasera and Nelly Opiyo and approve their settlement.",
+            "To ratify the exits of Lydia Kasera and Nelly Opiyo and approve the settlement of their balances.",
             "To adopt the governance framework: Board manual, Investment Committee charter, Investment Policy Statement and Data Protection Policy.",
             "To approve the members' portal Terms and Conditions and Non-Disclosure Agreement.",
             "To approve the 2027 strategic plan and operating budget.",
@@ -610,7 +633,7 @@ def annual():
         ["2", "Investment statements to 31 December 2026: Britam, Jubilee MMF, Jubilee FIF", "Treasurer", "Requested"],
         ["3", "2026 operating expenses and receipts", "Treasurer", "Requested"],
         ["4", "Welfare payments after 30 July 2026", "Treasurer / Welfare lead", "Requested"],
-        ["5", "Exit settlements: Nelly Opiyo and final Lydia Kasera balance", "Treasurer / Chairlady", "Requested"],
+        ["5", "Whether the exit balances of Lydia Kasera and Nelly Opiyo have been paid (date, amount, reference)", "Dr. Agnes (Chairlady)", "Asked"],
         ["6", "Minutes of the previous General Meeting", "Secretary", "Requested"],
         ["7", "Board and committee meetings and attendance in 2026; office bearers", "Secretary", "Requested"],
         ["8", "Audited financial statements for 2026", "Auditor", "Due Feb 2027"]], [1.0, 9.4, 3.8, 2.8], first_col_accent=True)
@@ -629,7 +652,7 @@ def annual():
         ["CMA", "Capital Markets Authority, the regulator of investment schemes in Kenya"],
         ["ODPC", "Office of the Data Protection Commissioner"]], [4.0, 13.0])
     d.caption("Prepared for the Board of AWIVEST Enterprises Limited  |  Draft, 28 November 2026")
-    p = OUT / f"{DATE} AWIVEST Annual Report 2026 (draft v5).docx"; d.save(p); return p
+    p = OUT / f"{DATE} AWIVEST Annual Report 2026 (draft v6).docx"; d.save(p); return p
 
 if __name__ == "__main__":
     for f in (financial, welfare, annual):

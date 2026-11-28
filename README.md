@@ -13,11 +13,11 @@ Private working repository for the **AWIVEST 2026 Annual (Financial) Report**, t
 | Base position | AWI Final Compiled Statement 2018 to Jul 2026 (latest audited) |
 | Fund value 30 Jul 2026 | KES 119,939,314.29 (members 117,289,397.17 + fees 1,614,427.56 + welfare 1,035,489.57) |
 | Checks | `tools/check_report.py` PASS, `tools/check_workbook.py` PASS |
-| Annual Report | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v5).docx` |
-| Financial Report | `reports/2026-11-28 AWIVEST Financial Report 2026 (draft v1).docx` |
+| Annual Report | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v6).docx` |
+| Financial Report | `reports/2026-11-28 AWIVEST Financial Report 2026 (draft v2).docx` |
 | Workbook | `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` (v6) |
-| Welfare Report | `reports/2026-11-28 AWIVEST Welfare Report 2026 (draft v2).docx` |
-| Year-end data | Treasurer data request drafted (`reports/2026-11-28 AWIVEST Treasurer Data Request 2026.docx`) |
+| Welfare Report | `reports/2026-11-28 AWIVEST Welfare Report 2026 (draft v3).docx` |
+| Year-end data | Treasurer data request drafted (`reports/2026-11-28 AWIVEST Treasurer Data Request 2026 (v2).docx`) |
 | Document standard | `docs/DOCUMENT-STANDARD.md` (all documents follow it) |
 
 ## Layout
