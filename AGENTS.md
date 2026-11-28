@@ -4,13 +4,13 @@ Read this file, then HANDOVER.md (where things stand), then CHANGELOG.md (latest
 
 ## 1. What this repo is
 
-Private working repo for African Women Investors (AWIVEST):
+Private working repo for African Women Investors (AWIVEST). Legal registered name: **AWIVEST Enterprises Limited** (KRA PIN P051725161K).
 
 | Deliverable | Live file |
 |---|---|
-| Annual (Financial) Report 2026 | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v2).docx` (newest dated file in `reports/` is current) |
+| Annual (Financial) Report 2026 | `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v3).docx` (newest dated file in `reports/` is current) |
 | Welfare Report 2026 | Town document (July position); add a `.docx`/`.pdf` here when finalised |
-| Member contributions and earnings workbook | `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` (v5) |
+| Member contributions and earnings workbook | `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` (v6) |
 | Reconciled data | `data/compiled_2026-07-30.csv` |
 
 The workbook and reports are updated through to the audited 31 December 2026 position (audit due Feb 2027; AGM proposed 20 March 2027).
@@ -46,18 +46,19 @@ Totals: 106,396,145.00 + 7,027,118.00 + 5,321,134.17 - 1,455,000.00 = 117,289,39
 
 2026 return (Jan to Jul, member capital): **4.77% money-weighted** (Modified Dietz 4.7676%, XIRR 4.7688%), from the members portal (`lib/performance.ts`, `member_valuations`). Do not annualise it in the report.
 
-### Interest columns: labels NOT yet confirmed
-The PDF has five interest columns. CSV names follow the members portal reading:
+### Interest columns (confirmed from the statement header, 28 Nov 2026)
+Column positions in the PDF header (x-coordinates checked) give:
 
-| CSV column | Amount | Portal / workbook label | Draft Annual Report label |
-|---|---:|---|---|
-| interest_2018_2023 | 3,027,291.99 | Interest 2018-2023 | Earlier placements |
-| interest_col2_britam_per_portal | 10,950,882.85 | Britam | Earlier placements |
-| interest_col3_jubilee_mmf_per_portal | 17,883,723.44 | Jubilee MMF | Britam |
-| interest_col4_jubilee_fif_per_portal | 5,013,993.43 | Jubilee FIF | Jubilee MMF |
-| interest_col5_jubilee_fif_apr_jul | 281,504.63 | Jubilee FIF (Apr-Jul) | Jubilee FIF |
+| CSV column | Amount | Statement heading |
+|---|---:|---|
+| interest_2018_2023 | 3,027,291.99 | 2018-2023: Interest 2018-2023 |
+| interest_2018_2023_col2 | 10,950,882.85 | 2018-2023: second column, no heading in the statement |
+| britam_2024_jul2026 | 17,883,723.44 | 2024-30 Jul 2026: Britam Interest |
+| jubilee_mmf_2024_jul2026 | 5,013,993.43 | 2024-30 Jul 2026: Jubilee MMF Interest |
+| jubilee_fif_apr_jul2026 | 281,504.63 | April 2026-July 2026: Jubilee FIF |
 
-Until the Treasurer confirms from provider statements, keep "provider labels to confirm" on report Figures 5 and 7 and section 6. When confirmed: rename the CSV headers, update `check_report.py` INTEREST_COLS, fix the report charts/tables, and record it in CHANGELOG.
+Earlier placements 2018-2023 = 3,027,291.99 + 10,950,882.85 = 13,978,174.84 (the Annual Report reading is correct). Welfare income: Britam 27,148.18, Jubilee MMF 7,393.92, Jubilee FIF 947.46.
+**Warning:** the members portal (`awiportal/membersportal`, `web/lib/interestSources.ts`) and workbook v4 labelled these one column off (Britam = 10.95M). Workbook v6 is fixed; the portal is not (separate repo, needs its own change).
 
 ## 4. The workbook (`workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx`)
 
@@ -87,7 +88,7 @@ Built in Word with native charts. Each chart's data lives in `word/charts/chartN
 | chart1 / chart2 | Contributions by year / cumulative (year-tagged 76.35M; audited lifetime 83.20M) |
 | chart3 | Fund value bridge 31 Dec 2025 to 30 Jul 2026 |
 | chart4 | Figure 4 sources of fund value: contributions net of withdrawals 81.75 / income 37.16 / welfare 1.04 (68.2% / 31.0% / 0.9%) |
-| chart5, chart7 | Income by provider (labels to confirm) |
+| chart5, chart7 | Income by provider (Britam 17.88, Jubilee MMF 5.01, Jubilee FIF 0.28; earlier placements 13.98) |
 | chart6 | Members by balance band (10 / 5 / 13 / 14 / 2 / 4) |
 | chart8 | Welfare fund build-up |
 | chart9 | 2027 operating budget (KES 1,116,834) |

@@ -1,6 +1,6 @@
 # Handover: AWIVEST Financial Report 2026
 
-Last updated: **28 November 2026** (update 2: sources, workbook v5, AGENTS.md, logos). Read AGENTS.md first.
+Last updated: **28 November 2026** (update 3: interest headings confirmed, legal name, exits unpaid; workbook v6, report draft v3). Read AGENTS.md first.
 
 Read this first. Update it every time data or reports change.
 
@@ -8,7 +8,7 @@ Read this first. Update it every time data or reports change.
 
 | | |
 |---|---|
-| Entity | African Women Investors (AWIVEST) |
+| Entity | African Women Investors (AWIVEST); legal name AWIVEST Enterprises Limited |
 | Reports | Annual (Financial) Report 2026, Welfare Report 2026 |
 | Period | Financial year to 31 December 2026; current figures at 30 July 2026 |
 | Authoritative source | AWI Final Compiled Statement 2018 to Jul 2026 (excl exits), the latest audited position |
@@ -48,12 +48,17 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
      - Member Statement "As at" corrected from 4 August to 30 July 2026; Cover version v5; Reconciliation & Queries section 7 records the changes.
    - Annual Report draft v2 re-audited: the 48-row member appendix ties row by row and in total to the compiled statement; Figure 6 balance bands (10/5/13/14/2/4) confirmed; growth +11.1% and +10.2% confirmed; 1.44x and 44.7% confirmed.
    - `tools/check_workbook.py` added (PASS); `AGENTS.md` added with full rules for any agent; logos added to `assets/`.
+7. **Update 3 (28 Nov 2026):**
+   - Interest headings confirmed from the statement PDF header: Britam = 17,883,723.44, Jubilee MMF = 5,013,993.43, Jubilee FIF (Apr-Jul 2026) = 281,504.63, and two 2018-2023 columns (3,027,291.99 and 10,950,882.85). The Annual Report reading was right; workbook v4 / portal labels were one column off. Workbook Compiled tab headings, CSV headers and `check_report.py` corrected; "to confirm" removed from report Figures 5, 7 and section 6.
+   - Legal name AWIVEST Enterprises Limited: workbook titles changed from "AWIVEST LTD"; report section 1 (AGM notice) and section 2 now name it.
+   - Exits: Wigsby is not sure whether Lydia Kasera's remaining balance or Nelly Opiyo's balance has been paid. Report 5.5 now reads "Exiting ... payment of the remaining balance not yet confirmed" (was "Exited ... settled per the deed"). Both stay "Exiting" in the workbook.
+   - Report: `reports/2026-11-28 AWIVEST Annual Report 2026 (draft v3).docx`.
 
 ## 4. Open items
 
 | # | Item | Owner |
 |---|---|---|
-| 1 | **Interest column labels**: portal reads col2 = Britam 10,950,882.85, col3 = Jubilee MMF 17,883,723.44, col4 = Jubilee FIF 5,013,993.43; the draft report reads Britam = 17.88M. Confirm against provider statements. CSV column names follow the portal reading until confirmed. | Treasurer |
+| 1 | RESOLVED 28 Nov 2026: interest headings confirmed from the statement (Britam 17,883,723.44). Still to correct in the members portal `web/lib/interestSources.ts` (separate repo; labels one column off) | Portal developer |
 | 2 | Contributions Aug to Dec 2026 with bank / M-PESA statements | Treasurer |
 | 3 | Provider statements to 31 Dec 2026 (Britam, Jubilee MMF, Jubilee FIF) | Treasurer |
 | 4 | Welfare: breakdown of the 1,000,000 contributions; claims paid after 30 Jul | Treasurer / Welfare lead |
@@ -61,10 +66,10 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
 | 6 | Treatment of 2026 operating expenses (expense register v1.9, KES 395,124.45; 119,191.80 paid personally by Dr. Agnes) | Board |
 | 7 | Board/committee meetings and attendance; office bearers; previous AGM minutes | Secretary |
 | 8 | Audited financial statements 2026 | Auditor (Feb 2027) |
-| 9 | Lydia Kasera status: Annual Report says "Exited / Withdrew 31 Jul 2026, settled per the deed"; workbook and portal still "Exiting" with 6,208,245.71 in the fund. Confirm and align | Chairlady |
+| 9 | Exit payments NOT confirmed: Lydia Kasera (AWI-007) remaining 6,208,245.71 and Nelly Opiyo (AWI-022) 7,865,698.84. Get bank evidence (date, amount, reference) before marking either "Exited" | Treasurer / Chairlady |
 | 10 | Director name spelling: Governance table "Everlyn Akelo Okech" vs statement "Everlyn Akelo Oketch" | Secretary |
 | 11 | Member list: "Agnes' " (AWI-039) needs a full name; Jennifer Barassa and Silper Pesa on the 2026 schedule have no balances | Treasurer |
-| 12 | Entity name: workbook says "AWIVEST LTD"; expense register uses "AWIVEST Enterprises Limited". Confirm the legal name for the report | Chairlady |
+| 12 | RESOLVED 28 Nov 2026: legal name is AWIVEST Enterprises Limited | - |
 | 13 | Provider split of 2026 growth (workbook column N) once provider statements arrive | Treasurer |
 | 14 | Treasurer name and email (to record in AGENTS.md section 7) | Wigsby |
 

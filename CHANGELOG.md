@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-28, update 3: interest headings confirmed, legal name, exits
+- Confirmed from the compiled statement header (column positions): Britam 2024-30 Jul 2026 = 17,883,723.44; Jubilee MMF = 5,013,993.43; Jubilee FIF Apr-Jul 2026 = 281,504.63; 2018-2023 has two columns (3,027,291.99 and 10,950,882.85). Workbook v4 and the members portal had these one column off.
+- Workbook v6: Compiled tab headings corrected; "AWIVEST LTD" replaced by "AWIVEST Enterprises Limited"; reconciliation section 8.
+- CSV interest headers renamed; `check_report.py` updated (PASS).
+- Annual Report draft v3: "provider labels to confirm" removed from Figures 5, 7 and section 6; legal name added to the AGM notice and section 2; Lydia Kasera exit now "Exiting ... payment of the remaining balance not yet confirmed".
+
 ## 2026-11-28, update 2: sources, workbook v5, agent guide
 - Added `source/` with the original compiled statement PDF, Annual Report draft v1 and workbook v4.
 - Added `workbook/AWI_Member_Contributions_Earnings_Cleaned_2026.xlsx` v5: 2026 growth (5,321,134.17, column N) and withdrawals (1,455,000.00, column O) posted from the compiled statement; balance formula now deducts withdrawals; Summary total fund now 119,939,314.30 with an "Agrees" check; Member Statement date 30 July 2026; Cover v5; reconciliation section 7.

@@ -1,4 +1,4 @@
-row,member_no,name,type,status,contributions,interest_2018_2023,interest_col2_britam_per_portal,interest_col3_jubilee_mmf_per_portal,interest_col4_jubilee_fif_per_portal,interest_col5_jubilee_fif_apr_jul,total_interest,withdrawal,total
+row,member_no,name,type,status,contributions,interest_2018_2023,interest_2018_2023_col2,britam_2024_jul2026,jubilee_mmf_2024_jul2026,jubilee_fif_apr_jul2026,total_interest,withdrawal,total
 1,AWI-001,Agnes A Odinga,member,active,6920991.30,238729.22,776918.45,1285123.00,447876.81,30927.19,2779574.66,0.00,9700565.97
 2,AWI-002,Maureen Onyango,member,active,2444276.57,94054.55,349255.27,566419.77,125233.34,10222.41,1145185.33,0.00,3589461.91
 3,AWI-003,Rachel Anyango Mirindo,member,active,6185605.03,212327.46,733272.75,1278726.56,472225.57,1808.47,2698360.81,0.00,8883965.84

@@ -25,9 +25,8 @@ HDR_INTEREST       = Decimal("37157396.35")   # members + membership fees (welfa
 HDR_WITHDRAWALS    = Decimal("1456000.00")    # AWI-007 1,455,000 + fees pool 1,000
 EXITS              = ("AWI-007", "AWI-022")
 TOL                = Decimal("0.05")          # rounding tolerance in the source statement
-INTEREST_COLS = ["interest_2018_2023", "interest_col2_britam_per_portal",
-                 "interest_col3_jubilee_mmf_per_portal", "interest_col4_jubilee_fif_per_portal",
-                 "interest_col5_jubilee_fif_apr_jul"]
+INTEREST_COLS = ["interest_2018_2023", "interest_2018_2023_col2", "britam_2024_jul2026",
+                 "jubilee_mmf_2024_jul2026", "jubilee_fif_apr_jul2026"]
 
 errors, warnings = [], []
 def D(x): return Decimal(x or "0")
