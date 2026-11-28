@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-11-28, update 7: minutes of the Chairlady call, 27 Nov 2026
+- Added `minutes/2026-11-27 AWIVEST Minutes, Chairlady call (draft v1).docx` (built by `tools/build_minutes_2026_11_27.py`): agenda, reports, work report request, Chairlady's return by Sat 5 Dec, social media with Mercy's team, KOFISI party Fri 11 Dec, four investment scenarios, reference material (Appendix A), action items A1 to A10.
+
 ## 2026-11-28, update 6: exits as a question to Dr. Agnes; four documents refreshed
 - Treasurer Data Request v2: new section 2, Questions for Dr. Agnes (exit payments, Treasurer contact); Part A renumbered; Received column; reference number.
 - Annual Report draft v6, Financial Report draft v2, Welfare Report draft v3: document control table; consistent exit section with not-paid vs paid comparison; information-awaited tables point exit questions to the Chairlady. No figures changed; both checks PASS.
