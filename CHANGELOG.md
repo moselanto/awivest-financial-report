@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28, update 5: reports generated in the house style
+- Added `tools/build_reports.py` and `tools/awi_charts.py`; extended `tools/awi_docx.py` (KPI tiles, pictures, page breaks, totals rows).
+- Added Annual Report draft v5, Financial Report draft v1 and Welfare Report draft v2 in `reports/`, all built from `data/compiled_2026-07-30.csv` and the reconciled appendix. No figures changed; both checks PASS.
+
 ## 2026-11-28, update 4: document standard, director name, Treasurer data request
 - Added `docs/DOCUMENT-STANDARD.md`: how every AWIVEST document must look (palette, logo, A4 layout, Calibri type scale, header/footer, tables that never split rows, callouts, writing rules, file naming, pre-share checklist).
 - Added `tools/awi_docx.py` (house-style helpers for python-docx) and `tools/build_data_request.py`.

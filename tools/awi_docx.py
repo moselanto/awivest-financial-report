@@ -169,3 +169,44 @@ class AwiDoc:
 
     def save(self, path):
         self.d.save(str(path))
+
+
+def _kpi_tiles(self, items, cols=3):
+    """items: list of (big_figure, label). Tint tiles with a thick purple top bar."""
+    from docx.shared import Pt
+    t = self.d.add_table(rows=0, cols=cols); table_borders(t, WHITE, "36")
+    for i in range(0, len(items), cols):
+        cells = t.add_row().cells
+        for c, it in zip(cells, items[i:i + cols]):
+            shade(c, TINT)
+            tcPr = c._tc.get_or_add_tcPr(); b = OxmlElement("w:tcBorders")
+            b.append(_el("w:top", **{"w:val": "single", "w:sz": "30", "w:color": PURPLE})); tcPr.append(b)
+            p = c.paragraphs[0]; p.paragraph_format.space_before = Pt(4); p.paragraph_format.space_after = Pt(0)
+            r = p.add_run(it[0]); r.bold = True; r.font.size = Pt(16); r.font.color.rgb = rgb(PURPLE)
+            p2 = c.add_paragraph(); p2.paragraph_format.space_after = Pt(4)
+            r = p2.add_run(it[1]); r.font.size = Pt(8.5); r.font.color.rgb = rgb(GREY)
+    self.para(after=2)
+    return t
+
+def _picture(self, path, width_cm=17.0):
+    self.d.add_picture(str(path), width=Cm(width_cm))
+    self.d.paragraphs[-1].paragraph_format.space_after = Pt(2)
+
+def _page_break(self):
+    from docx.enum.text import WD_BREAK
+    self.d.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+
+def _bold_last_row(self, table, top_rule=True):
+    row = table.rows[-1]
+    for c in row.cells:
+        for p in c.paragraphs:
+            for r in p.runs:
+                r.bold = True; r.font.color.rgb = rgb(PURPLE)
+        if top_rule:
+            tcPr = c._tc.get_or_add_tcPr(); b = OxmlElement("w:tcBorders")
+            b.append(_el("w:top", **{"w:val": "single", "w:sz": "12", "w:color": PURPLE})); tcPr.append(b)
+
+AwiDoc.kpi_tiles = _kpi_tiles
+AwiDoc.picture = _picture
+AwiDoc.page_break = _page_break
+AwiDoc.bold_last_row = _bold_last_row

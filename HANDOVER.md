@@ -1,6 +1,6 @@
 # Handover: AWIVEST Financial Report 2026
 
-Last updated: **28 November 2026** (update 4: document standard, director name, Treasurer data request; report draft v4). Read AGENTS.md first.
+Last updated: **28 November 2026** (update 5: Annual Report v5, Financial Report v1 and Welfare Report v2 generated in the house style). Read AGENTS.md first.
 
 Read this first. Update it every time data or reports change.
 
@@ -57,6 +57,10 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
    - Document standard added: `docs/DOCUMENT-STANDARD.md` (AWI palette, type, header/footer, tables, writing rules) and `tools/awi_docx.py` (python-docx helpers). All future documents follow it.
    - Director name confirmed as Everlyn Akelo Oketch; governance table corrected in report draft v4 (no other changes).
    - Treasurer data request drafted in the house style (`tools/build_data_request.py`).
+9. **Update 5 (28 Nov 2026):**
+   - `tools/build_reports.py` generates three reports from `data/` with assertions on every control total: Annual Report draft v5 (full rebuild in the house style, charts in AWI palette), Financial Report draft v1 (new: highlights, statement of members' funds with 31 Dec 2025 comparatives, statement of changes by pool, sources of value, income by provider, notes 6.1 to 6.11 presented with reference to IFRS principles, member appendix) and Welfare Report draft v2 (docx in house style).
+   - Welfare pool shown without a 31 Dec 2025 comparative until the Treasurer confirms when the KES 1,000,000 was received (request A3).
+   - No figures changed; both checks PASS.
 
 ## 4. Open items
 
