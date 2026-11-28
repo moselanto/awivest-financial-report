@@ -72,6 +72,7 @@ How the statement header reconciles: contributions 83,202,428.38 and interest 37
 ## 3a. Investment strategy (minutes action 7)
 
 Draft paper: `reports/2026-11-28 AWIVEST Investment Strategy Options (draft v1).docx`. Net return on KES 100M at current rates: S1 managers 8.57%; S2 direct government 11.53%; S3 half and half 10.38%; S4 fully self-managed 8.64% after about KES 3.18M staff and dealing costs. Recommendation: phase in S3, then S2/S4. Open: legal opinion (CIS rules, 50-member cap), tax opinion (corporation tax on company income), actual provider fees, manager and bank quotes. Refresh rates before the Board meeting.
+Paper now at draft v2 (`reports/2026-11-28 AWIVEST Investment Strategy Options (draft v2).docx`). Draft Board resolutions and the manager scoring template (`reports/2026-12-18 ... Scoring Template.docx/.xlsx`) added 28 Nov.
 Pack prepared 28 Nov: Board summary, draft IPS (`reports/`), RFP emails to GenAfrica, ICEA Lion, CIC, Old Mutual, Sanlam Allianz (due Fri 18 Dec), and opinion letters to an advocate and a tax adviser (`correspondence/`; names and addresses to fill in, signed by Dr. Agnes).
 
 ## 4. Open items

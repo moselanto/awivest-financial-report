@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-28, update 13: Board resolutions, scoring template, investment paper v2
+- Added draft Board resolutions (investment strategy, RFPs, opinions, IPS, Investment Committee) and the fund manager proposal scoring template (Word and Excel with formulas); builder `tools/build_board_pack.py`.
+- Investment Strategy Options draft v2 (`tools/build_investment_options_v2.py`): summary for the Chairlady, key terms, market today, member impact, real returns, sensitivity (rates -2 / +1 points, 30% corporation tax), five-year projection, weighted scoring, risk matrix, timeline Dec 2026 to Dec 2027.
+
 ## 2026-11-28, update 12: investment pack
 - Added Board summary of the investment options paper (draft v1), Investment Policy Statement (draft v1, for Board approval), builder `tools/build_investment_pack.py`.
 - Added `correspondence/`: RFP emails to five fund managers (proposals due Fri 18 Dec 2026); letters requesting a legal opinion (capital markets advocate) and a tax opinion.
