@@ -1,0 +1,71 @@
+# Handover: AWIVEST Financial Report 2026
+
+Last updated: **28 November 2026** (update 1: repo set up, Annual Report draft v2).
+
+Read this first. Update it every time data or reports change.
+
+## 1. Background
+
+| | |
+|---|---|
+| Entity | African Women Investors (AWIVEST) |
+| Reports | Annual (Financial) Report 2026, Welfare Report 2026 |
+| Period | Financial year to 31 December 2026; current figures at 30 July 2026 |
+| Authoritative source | AWI Final Compiled Statement 2018 to Jul 2026 (excl exits), the latest audited position |
+| Reviewed by | Dr. Agnes Odinga, Founder and Chairlady |
+| AGM (proposed) | Saturday 20 March 2027 |
+
+## 2. Key figures at 30 July 2026 (reconciled)
+
+| Item | KES |
+|---|---:|
+| Member balances (48 accounts) | 117,289,397.17 |
+| Membership fees pool (ACC-FEES) | 1,614,427.56 |
+| Welfare pool (ACC-WELFARE) | 1,035,489.57 |
+| **Fund value** | **119,939,314.29** |
+| Fund excluding exits (AWI-007, AWI-022) | 105,865,369.74 |
+| 2026 money-weighted return, Jan to Jul (member capital, not annualised) | 4.77% |
+
+How the statement header reconciles: contributions 83,202,428.38 and interest 37,157,396.35 cover members + the fees pool only (welfare excluded). 83,202,428.38 + 37,157,396.35 - withdrawals 1,456,000.00 + welfare 1,035,489.57 = 119,939,314.30 (0.01 rounding). Member-only lifetime interest = 37,157,396.35 - fees interest 701,165.17 = 36,456,231.18.
+
+## 3. What has been done
+
+1. Repo set up with README, this handover, CHANGELOG.
+2. `data/compiled_2026-07-30.csv` built from the compiled statement (48 members, ACC-FEES, ACC-WELFARE). Withdrawals stored as negatives (AWI-007 -1,455,000; ACC-FEES -1,000).
+3. `tools/check_report.py` checks each row (interest columns = total interest; contributions + interest + withdrawal = total) and the control totals. Current result: PASS.
+4. Annual Report draft v2 (`reports/`), corrections to the draft received 28 Nov 2026:
+   - Highlights: member balances 117,289,397 (was 117,289,418).
+   - Return: 8.6% annualised replaced with the 4.77% money-weighted return for Jan to Jul (Modified Dietz 4.7676%, XIRR 4.7688%) in the Chairlady's statement, highlights, section 5.3, basis of preparation and glossary.
+   - Table 5.2: welfare pool shown separately at 1,035,489.57 (0.9%); note corrected (welfare income is not in the 37.16M interest).
+   - Figure 4 donut: contributions net of withdrawals 81.75 / income 37.16 / welfare 1.04, giving 68.2% / 31.0% / 0.9%, consistent with table 5.2. Embedded chart data updated too.
+   - Figures 5 and 7 and the section 6 concentration paragraph marked "provider labels to confirm".
+5. Welfare Report 2026 drafted as a Town document on the 30 July position.
+
+## 4. Open items
+
+| # | Item | Owner |
+|---|---|---|
+| 1 | **Interest column labels**: portal reads col2 = Britam 10,950,882.85, col3 = Jubilee MMF 17,883,723.44, col4 = Jubilee FIF 5,013,993.43; the draft report reads Britam = 17.88M. Confirm against provider statements. CSV column names follow the portal reading until confirmed. | Treasurer |
+| 2 | Contributions Aug to Dec 2026 with bank / M-PESA statements | Treasurer |
+| 3 | Provider statements to 31 Dec 2026 (Britam, Jubilee MMF, Jubilee FIF) | Treasurer |
+| 4 | Welfare: breakdown of the 1,000,000 contributions; claims paid after 30 Jul | Treasurer / Welfare lead |
+| 5 | Exit settlements: Lydia Kasera (AWI-007) final, Nelly Opiyo (AWI-022) | Chairlady / Treasurer |
+| 6 | Treatment of 2026 operating expenses (expense register v1.9, KES 395,124.45; 119,191.80 paid personally by Dr. Agnes) | Board |
+| 7 | Board/committee meetings and attendance; office bearers; previous AGM minutes | Secretary |
+| 8 | Audited financial statements 2026 | Auditor (Feb 2027) |
+
+## 5. Rules
+
+- The compiled statement is authoritative. Every report figure must tie to it (or, later, to the 31 Dec 2026 audited statements).
+- Run `python tools/check_report.py` before every commit; it must print PASS.
+- Portal exports: do NOT use `member_finances.opening_balance_2025` or `total_interest_2026` (overwritten by the 12 Sep 2026 re-import). Use `member_valuations` for period endpoints.
+- Never invent figures; mark anything unconfirmed "Awaiting data" or "To confirm".
+- Keep member names out of anything shared outside this private repo.
+
+## 6. Update procedure
+
+1. Add new source data under `data/` with a dated filename (for example `compiled_2026-12-31.csv`).
+2. Update the control totals in `tools/check_report.py` if the reporting date changes; run it until PASS.
+3. Update the report in `reports/` as a new dated version.
+4. Update this file (sections 2 to 4) and add a CHANGELOG entry.
+5. One commit to `main` naming what changed.
